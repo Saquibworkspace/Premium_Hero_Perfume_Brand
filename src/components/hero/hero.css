@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&display=swap');
+
+.hero-container {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at 65% 35%, #990000 0%, #000000 80%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: 'Playfair Display', serif;
+}
+
+.brand-main {
+  font-size: 16vw;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.08);
+  margin: -2vw 0;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+}
+
+.bg-text-wrapper {
+  position: absolute;
+  text-align: center;
+  z-index: 1;
+}
+
+.product-stage {
+  z-index: 2;
+  transform: scale(1.1);
+  filter: drop-shadow(0 30px 60px rgba(0,0,0,0.9));
+}
+
+.perfume-img {
+  max-height: 70vh;
+}
+
+.bottom-content {
+  position: absolute;
+  bottom: 10%;
+  left: 8%;
+  z-index: 3;
+}
+
+.sub-text {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  line-height: 1.1;
+  border-left: 3px solid #ff0000;
+  padding-left: 15px;
+}
+
+@media (max-width: 768px) {
+  .sub-text { font-size: 1.5rem; }
+  .brand-main { font-size: 22vw; }
+}
